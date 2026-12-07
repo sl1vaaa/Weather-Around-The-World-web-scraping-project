@@ -61,7 +61,23 @@ The cleaned dataset is saved as:
 
 clean_weather.csv
 
-4. Expected Output
+4. Saving cleaned and transformed data into SQLite database
+
+After generating both CSV files, execute:
+
+python save_to_database.py
+
+This script uses Python's built-in sqlite3 module and Pandas to create a SQLite database named weather.db. Both CSV files are imported into separate database tables.
+
+The database contains two tables:
+
+raw_weather: Stores the original weather data from get_weather.csv.
+
+clean_weather: Stores the cleaned and transformed data from clean_weather.csv.
+
+The database can be queried using SQL to retrieve records, verify data, and perform additional analysis.
+
+5. Expected Output
 
 After running both programs, the project directory should contain:
 
@@ -69,8 +85,11 @@ Weather-Around-The-World-web-scraping-project/
 │
 ├── get_weather.py
 ├── clean_weather.py
+├── save_to_database.py
 ├── get_weather.csv
 ├── clean_weather.csv
+├── weather.db
 └── README.md
 
 The scraper currently retrieves approximately 141 weather records. The cleaning script preserves the original dataset and generates a separate cleaned CSV for further analysis.
+
