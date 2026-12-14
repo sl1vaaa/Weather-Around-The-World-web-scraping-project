@@ -1,142 +1,142 @@
-City,Country,Weather,Temperature,Wind,Local_Time
-Accra,Ghana,Passing clouds. Warm,82,7.0,Sat 2:19 am
-Addis Ababa,Ethiopia,Passing clouds. Cool,55,2.0,Sat 5:19 am
-Adelaide,Australia,Cool,69,9.0,Sat 12:49 pm
-Algiers,Algeria,Passing clouds. Cool,60,7.0,Sat 3:19 am
-Almaty,Kazakhstan,More clouds than sun. Chilly,36,1.0,Sat 7:19 am
-Amman,Jordan,Clear. Refreshingly cool,55,1.0,Sat 5:19 am
-Amsterdam,Netherlands,Clear. Chilly,27,10.0,Sat 3:19 am
-Anadyr,Russia,Snow flurries. Overcast,25,7.0,Sat 2:19 pm
-Anchorage,USA,Mostly cloudy. Chilly,29,9.0,Fri 5:19 pm
-Ankara,Turkey,Clear. Chilly,32,2.0,Sat 5:19 am
-Antananarivo,Madagascar,Passing clouds. Cool,61,6.0,Sat 5:19 am
-Asuncion,Paraguay,Passing clouds. Mild,72,7.0,Fri 11:19 pm
-Athens,Greece,Mild,63,7.0,Sat 4:19 am
-Atlanta,USA,Clear. Quite cool,43,3.0,Fri 9:19 pm
-Auckland,New Zealand,Passing clouds. Mild,75,14.0,Sat 3:19 pm
-Bangkok,Thailand,Passing clouds. Warm,84,6.0,Sat 9:19 am
-Barcelona,Spain,Clear. Quite cool,45,16.0,Sat 3:19 am
-Beijing,China,Sunny. Quite cool,43,20.0,Sat 10:19 am
-Beirut,Lebanon,Clear. Cool,47,2.0,Sat 4:19 am
-Belgrade,Serbia,Light rain. Fog,37,7.0,Sat 3:19 am
-Bengaluru,India,Fog. Mild,70,9.0,Sat 7:49 am
-Berlin,Germany,Overcast. Chilly,32,7.0,Sat 3:19 am
-Bogota,Colombia,Passing clouds. Cool,52,2.0,Fri 9:19 pm
-Boston,USA,Passing clouds. Cool,49,16.0,Fri 9:19 pm
-Brasilia,Brazil,Passing clouds. Mild,75,3.0,Fri 11:19 pm
-Brisbane,Australia,Mild,78,3.0,Sat 12:19 pm
-Brussels,Belgium,Clear. Chilly,27,7.0,Sat 3:19 am
-Bucharest,Romania,Light rain. Mostly cloudy,37,16.0,Sat 4:19 am
-Budapest,Hungary,Partly cloudy. Chilly,36,5.0,Sat 3:19 am
-Buenos Aires,Argentina,Clear. Warm,79,7.0,Fri 11:19 pm
-Cairo,Egypt,Fog. Mild,63,5.0,Sat 4:19 am
-Calgary,Canada,Partly cloudy. Quite cool,41,15.0,Fri 8:19 pm
-Canberra,Australia,Broken clouds. Mild,73,13.0,Sat 1:19 pm
-Cape Town,South Africa,Partly cloudy. Mild,63,9.0,Sat 4:19 am
-Caracas,Venezuela,Passing clouds. Warm,81,3.0,Fri 10:19 pm
-Casablanca,Morocco,Cool,55,1.0,Sat 2:19 am
-Chicago,USA,Passing clouds. Cool,45,12.0,Fri 8:19 pm
-Copenhagen,Denmark,Overcast. Chilly,39,12.0,Sat 3:19 am
-Dallas,USA,Clear. Refreshingly cool,61,7.0,Fri 8:19 pm
-Dar es Salaam,Tanzania,Passing clouds. Warm,79,3.0,Sat 5:19 am
-Darwin,Australia,Broken clouds. Hot,91,12.0,Sat 11:49 am
-Denver,USA,Passing clouds. Refreshingly cool,56,17.0,Fri 7:19 pm
-Detroit,USA,Overcast. Chilly,38,7.0,Fri 9:19 pm
-Dhaka,Bangladesh,Clear. Mild,69,0.0,Sat 8:19 am
-Doha,Qatar,Passing clouds. Mild,73,3.0,Sat 5:19 am
-Dubai,United Arab Emirates,Clear. Mild,73,5.0,Sat 6:19 am
-Dublin,Ireland,Passing clouds. Chilly,37,3.0,Sat 2:19 am
-Edmonton,Canada,Overcast. Quite cool,41,10.0,Fri 8:19 pm
-Frankfurt,Germany,Clear. Chilly,32,8.0,Sat 3:19 am
-Guatemala City,Guatemala,Passing clouds. Cool,61,18.0,Fri 8:19 pm
-Halifax,Canada,Drizzle. Fog,45,9.0,Fri 10:19 pm
-Hanoi,Vietnam,Clear. Mild,68,6.0,Sat 9:19 am
-Harare,Zimbabwe,Overcast. Mild,65,7.0,Sat 4:19 am
-Havana,Cuba,Passing clouds. Mild,66,3.0,Fri 10:19 pm
-Helsinki,Finland,Partly cloudy. Cold,21,3.0,Sat 4:19 am
-Hong Kong,Hong Kong,Passing clouds. Mild,73,13.0,Sat 10:19 am
-Honolulu,USA,Broken clouds. Mild,76,17.0,Fri 4:19 pm
-Houston,USA,Passing clouds. Cool,51,5.0,Fri 8:19 pm
-Indianapolis,USA,Passing clouds. Chilly,39,27.0,Fri 9:19 pm
-Islamabad,Pakistan,Clear. Cool,57,9.0,Sat 7:19 am
-Istanbul,Turkey,Partly cloudy. Cool,55,3.0,Sat 5:19 am
-Jakarta,Indonesia,Partly sunny. Warm,84,7.0,Sat 9:19 am
-Jerusalem,Israel,Cool,60,7.0,Sat 4:19 am
-Johannesburg,South Africa,Thundershowers. Overcast,67,20.0,Sat 4:19 am
-Kabul,Afghanistan,Clear. Refreshingly cool,59,4.0,Sat 6:49 am
-Karachi,Pakistan,Clear. Mild,64,2.0,Sat 7:19 am
-Kathmandu,Nepal,Fog. Cool,50,0.0,Sat 8:04 am
-Khartoum,Sudan,Clear. Mild,70,6.0,Sat 4:19 am
-Kingston,Jamaica,Warm,87,22.0,Fri 9:19 pm
-Kinshasa,Congo Dem. Rep.,Passing clouds. Mild,73,2.0,Sat 3:19 am
-Kiritimati,Kiribati,Broken clouds. Warm,88,10.0,Sat 4:19 pm
-Kolkata,India,Fog. Mild,68,6.0,Sat 7:49 am
-Kuala Lumpur,Malaysia,Passing clouds. Warm,81,2.0,Sat 10:19 am
-Kuwait City,Kuwait,Passing clouds. Mild,64,16.0,Sat 5:19 am
-Kyiv,Ukraine,Overcast. Chilly,25,4.0,Sat 4:19 am
-La Paz,Bolivia,Passing clouds. Cool,53,16.0,Fri 10:19 pm
-Lagos,Nigeria,Passing clouds. Warm,82,3.0,Sat 3:19 am
-Lahore,Pakistan,Fog. Cool,52,0.0,Sat 7:19 am
-Las Vegas,USA,Scattered clouds. Mild,68,7.0,Fri 6:19 pm
-Lima,Peru,Passing clouds. Warm,80,34.0,Fri 9:19 pm
-Lisbon,Portugal,Fog. Cool,52,0.0,Sat 2:19 am
-London,United Kingdom,Fog. Quite cool,41,8.0,Sat 2:19 am
-Los Angeles,USA,Clear. Mild,70,0.0,Fri 6:19 pm
-Madrid,Spain,Fog. Quite cool,45,3.0,Sat 3:19 am
-Managua,Nicaragua,Passing clouds. Warm,82,9.0,Fri 8:19 pm
-Manila,Philippines,Partly sunny. Warm,80,2.0,Sat 10:19 am
-Melbourne,Australia,Thundershowers. Broken clouds,68,20.0,Sat 1:19 pm
-Mexico City,Mexico,Light rain. Mostly cloudy,46,8.0,Fri 8:19 pm
-Miami,USA,Passing clouds. Mild,69,3.0,Fri 9:19 pm
-Minneapolis,USA,Overcast. Quite cool,42,11.0,Fri 8:19 pm
-Minsk,Belarus,Light snow. Passing clouds,27,8.0,Sat 5:19 am
-Montevideo,Uruguay,Clear. Mild,63,0.0,Fri 11:19 pm
-Montréal,Canada,Light rain. Fog,36,9.0,Fri 9:19 pm
-Moscow,Russia,Overcast. Chilly,29,4.0,Sat 5:19 am
-Mumbai,India,Clear. Mild,75,5.0,Sat 7:49 am
-Nairobi,Kenya,Passing clouds. Mild,64,8.0,Sat 5:19 am
-Nassau,Bahamas,Passing clouds. Mild,75,6.0,Fri 9:19 pm
-New Delhi,India,Fog. Cool,53,0.0,Sat 7:49 am
-New Orleans,USA,Clear. Cool,52,7.0,Fri 8:19 pm
-New York,USA,Overcast. Cool,47,8.0,Fri 9:19 pm
-Oslo,Norway,Passing clouds. Cold,25,2.0,Sat 3:19 am
-Ottawa,Canada,Light rain. Fog,36,2.0,Fri 9:19 pm
-Paris,France,Clear. Chilly,30,7.0,Sat 3:19 am
-Perth,Australia,Passing clouds. Mild,73,9.0,Sat 10:19 am
-Philadelphia,USA,Passing clouds. Cool,48,16.0,Fri 9:19 pm
-Phoenix,USA,Passing clouds. Mild,70,0.0,Fri 7:19 pm
-Prague,Czechia,Overcast. Chilly,28,6.0,Sat 3:19 am
-Reykjavik,Iceland,Snow flurries. Passing clouds,36,13.0,Sat 2:19 am
-Rio de Janeiro,Brazil,Mostly cloudy. Mild,72,8.0,Fri 11:19 pm
-Riyadh,Saudi Arabia,Clear. Refreshingly cool,57,2.0,Sat 5:19 am
-Rome,Italy,Passing clouds. Cool,50,3.0,Sat 3:19 am
-Salt Lake City,USA,Mostly cloudy. Cool,46,3.0,Fri 7:19 pm
-San Francisco,USA,Overcast. Cool,61,6.0,Fri 6:19 pm
-San Juan,Puerto Rico,Passing clouds. Warm,80,3.0,Fri 10:19 pm
-San Salvador,El Salvador,Passing clouds. Warm,77,9.0,Fri 8:19 pm
-Santiago,Chile,Clear. Mild,72,7.0,Fri 11:19 pm
-Santo Domingo,Dominican Republic,Passing clouds. Warm,84,0.0,Fri 10:19 pm
-São Paulo,Brazil,Overcast. Mild,66,5.0,Fri 11:19 pm
-Seattle,USA,Light rain. Fog,49,0.0,Fri 6:19 pm
-Seoul,South Korea,Sunny. Cool,50,16.0,Sat 11:19 am
-Shanghai,China,Passing clouds. Refreshingly cool,59,8.0,Sat 10:19 am
-Singapore,Singapore,Broken clouds. Warm,82,2.0,Sat 10:19 am
-Sofia,Bulgaria,Fog. Cool,45,2.0,Sat 4:19 am
-St. John's,Canada,Light rain. Overcast,37,3.0,Fri 10:49 pm
-Stockholm,Sweden,Clear. Cold,18,0.0,Sat 3:19 am
-Suva,Fiji,Overcast. Warm,81,25.0,Sat 2:19 pm
-Sydney,Australia,Sprinkles. Broken clouds,79,24.0,Sat 1:19 pm
-Taipei,Taiwan,Broken clouds. Mild,70,2.0,Sat 10:19 am
-Tallinn,Estonia,Overcast. Chilly,30,6.0,Sat 4:19 am
-Tashkent,Uzbekistan,Clear. Chilly,39,0.0,Sat 7:19 am
-Tegucigalpa,Honduras,Passing clouds. Mild,66,10.0,Fri 8:19 pm
-Tokyo,Japan,Sprinkles. Fog,52,5.0,Sat 11:19 am
-Toronto,Canada,Passing clouds. Chilly,37,8.0,Fri 9:19 pm
-Vancouver,Canada,Mostly cloudy. Cool,48,7.0,Fri 7:19 pm
-Vienna,Austria,Overcast. Chilly,30,13.0,Sat 3:19 am
-Warsaw,Poland,Passing clouds. Cold,23,9.0,Sat 3:19 am
-Washington DC,USA,Overcast. Cool,48,12.0,Fri 9:19 pm
-Winnipeg,Canada,Quite cool,44,3.0,Fri 9:19 pm
-Yangon,Myanmar,Passing clouds. Mild,75,2.0,Sat 8:49 am
-Zagreb,Croatia,Light snow. Overcast,34,9.0,Sat 3:19 am
-Zürich,Switzerland,Passing clouds. Chilly,32,6.0,Sat 3:19 am
+City,Country,Weather,Temperature_F,Wind_mph,Local_Time,Wind_Imputed
+Accra,Ghana,Passing clouds. Warm,82,7.0,Sat 2:37 am,False
+Addis Ababa,Ethiopia,Passing clouds. Cool,55,2.0,Sat 5:37 am,False
+Adelaide,Australia,Cool,69,9.0,Sat 1:07 pm,False
+Algiers,Algeria,Passing clouds. Cool,60,7.0,Sat 3:37 am,False
+Almaty,Kazakhstan,More clouds than sun. Chilly,36,1.0,Sat 7:37 am,False
+Amman,Jordan,Clear. Refreshingly cool,55,1.0,Sat 5:37 am,False
+Amsterdam,Netherlands,Clear. Chilly,27,10.0,Sat 3:37 am,False
+Anadyr,Russia,Snow flurries. Overcast,25,7.0,Sat 2:37 pm,False
+Anchorage,USA,Mostly cloudy. Chilly,29,9.0,Fri 5:37 pm,False
+Ankara,Turkey,Clear. Chilly,32,2.0,Sat 5:37 am,False
+Antananarivo,Madagascar,Passing clouds. Cool,61,6.0,Sat 5:37 am,False
+Asuncion,Paraguay,Passing clouds. Mild,72,7.0,Fri 11:37 pm,False
+Athens,Greece,Mild,63,7.0,Sat 4:37 am,True
+Atlanta,USA,Clear. Quite cool,43,3.0,Fri 9:37 pm,False
+Auckland,New Zealand,Passing clouds. Mild,75,14.0,Sat 3:37 pm,False
+Bangkok,Thailand,Passing clouds. Warm,84,6.0,Sat 9:37 am,False
+Barcelona,Spain,Clear. Quite cool,45,16.0,Sat 3:37 am,False
+Beijing,China,Sunny. Quite cool,43,20.0,Sat 10:37 am,False
+Beirut,Lebanon,Clear. Cool,47,2.0,Sat 4:37 am,False
+Belgrade,Serbia,Light rain. Fog,37,7.0,Sat 3:37 am,False
+Bengaluru,India,Fog. Mild,70,9.0,Sat 8:07 am,False
+Berlin,Germany,Overcast. Chilly,32,7.0,Sat 3:37 am,False
+Bogota,Colombia,Passing clouds. Cool,52,2.0,Fri 9:37 pm,False
+Boston,USA,Passing clouds. Cool,49,16.0,Fri 9:37 pm,False
+Brasilia,Brazil,Passing clouds. Mild,75,3.0,Fri 11:37 pm,False
+Brisbane,Australia,Mild,78,3.0,Sat 12:37 pm,False
+Brussels,Belgium,Clear. Chilly,27,7.0,Sat 3:37 am,False
+Bucharest,Romania,Light rain. Mostly cloudy,37,16.0,Sat 4:37 am,False
+Budapest,Hungary,Partly cloudy. Chilly,36,5.0,Sat 3:37 am,False
+Buenos Aires,Argentina,Clear. Warm,79,7.0,Fri 11:37 pm,False
+Cairo,Egypt,Fog. Mild,63,5.0,Sat 4:37 am,False
+Calgary,Canada,Partly cloudy. Quite cool,41,15.0,Fri 8:37 pm,False
+Canberra,Australia,Broken clouds. Mild,73,13.0,Sat 1:37 pm,False
+Cape Town,South Africa,Partly cloudy. Mild,63,9.0,Sat 4:37 am,False
+Caracas,Venezuela,Passing clouds. Warm,81,3.0,Fri 10:37 pm,False
+Casablanca,Morocco,Cool,55,1.0,Sat 2:37 am,False
+Chicago,USA,Passing clouds. Cool,45,12.0,Fri 8:37 pm,False
+Copenhagen,Denmark,Overcast. Chilly,39,12.0,Sat 3:37 am,False
+Dallas,USA,Clear. Refreshingly cool,61,7.0,Fri 8:37 pm,False
+Dar es Salaam,Tanzania,Passing clouds. Warm,79,3.0,Sat 5:37 am,False
+Darwin,Australia,Broken clouds. Hot,91,12.0,Sat 12:07 pm,False
+Denver,USA,Passing clouds. Refreshingly cool,56,17.0,Fri 7:37 pm,False
+Detroit,USA,Overcast. Chilly,38,7.0,Fri 9:37 pm,False
+Dhaka,Bangladesh,Clear. Mild,69,0.0,Sat 8:37 am,False
+Doha,Qatar,Passing clouds. Mild,73,3.0,Sat 5:37 am,False
+Dubai,United Arab Emirates,Clear. Mild,73,5.0,Sat 6:37 am,False
+Dublin,Ireland,Passing clouds. Chilly,37,3.0,Sat 2:37 am,False
+Edmonton,Canada,Overcast. Quite cool,41,10.0,Fri 8:37 pm,False
+Frankfurt,Germany,Clear. Chilly,32,8.0,Sat 3:37 am,False
+Guatemala City,Guatemala,Passing clouds. Cool,61,18.0,Fri 8:37 pm,False
+Halifax,Canada,Drizzle. Fog,45,9.0,Fri 10:37 pm,False
+Hanoi,Vietnam,Clear. Mild,68,6.0,Sat 9:37 am,False
+Harare,Zimbabwe,Overcast. Mild,65,7.0,Sat 4:37 am,False
+Havana,Cuba,Passing clouds. Mild,66,3.0,Fri 10:37 pm,False
+Helsinki,Finland,Partly cloudy. Cold,21,3.0,Sat 4:37 am,False
+Hong Kong,Hong Kong,Passing clouds. Mild,73,13.0,Sat 10:37 am,False
+Honolulu,USA,Broken clouds. Mild,76,17.0,Fri 4:37 pm,False
+Houston,USA,Passing clouds. Cool,51,5.0,Fri 8:37 pm,False
+Indianapolis,USA,Passing clouds. Chilly,39,27.0,Fri 9:37 pm,False
+Islamabad,Pakistan,Clear. Cool,57,9.0,Sat 7:37 am,False
+Istanbul,Turkey,Partly cloudy. Cool,55,3.0,Sat 5:37 am,False
+Jakarta,Indonesia,Partly sunny. Warm,84,7.0,Sat 9:37 am,False
+Jerusalem,Israel,Cool,60,7.0,Sat 4:37 am,True
+Johannesburg,South Africa,Thundershowers. Overcast,67,20.0,Sat 4:37 am,False
+Kabul,Afghanistan,Clear. Refreshingly cool,59,4.0,Sat 7:07 am,False
+Karachi,Pakistan,Clear. Mild,64,2.0,Sat 7:37 am,False
+Kathmandu,Nepal,Fog. Cool,50,0.0,Sat 8:22 am,False
+Khartoum,Sudan,Clear. Mild,70,6.0,Sat 4:37 am,False
+Kingston,Jamaica,Warm,87,22.0,Fri 9:37 pm,False
+Kinshasa,Congo Dem. Rep.,Passing clouds. Mild,73,2.0,Sat 3:37 am,False
+Kiritimati,Kiribati,Broken clouds. Warm,88,10.0,Sat 4:37 pm,False
+Kolkata,India,Fog. Mild,68,6.0,Sat 8:07 am,False
+Kuala Lumpur,Malaysia,Passing clouds. Warm,81,2.0,Sat 10:37 am,False
+Kuwait City,Kuwait,Passing clouds. Mild,64,16.0,Sat 5:37 am,False
+Kyiv,Ukraine,Overcast. Chilly,25,4.0,Sat 4:37 am,False
+La Paz,Bolivia,Passing clouds. Cool,53,16.0,Fri 10:37 pm,False
+Lagos,Nigeria,Passing clouds. Warm,82,3.0,Sat 3:37 am,False
+Lahore,Pakistan,Fog. Cool,52,0.0,Sat 7:37 am,False
+Las Vegas,USA,Scattered clouds. Mild,68,7.0,Fri 6:37 pm,False
+Lima,Peru,Passing clouds. Warm,80,34.0,Fri 9:37 pm,False
+Lisbon,Portugal,Fog. Cool,52,0.0,Sat 2:37 am,False
+London,United Kingdom,Fog. Quite cool,41,8.0,Sat 2:37 am,False
+Los Angeles,USA,Clear. Mild,70,0.0,Fri 6:37 pm,False
+Madrid,Spain,Fog. Quite cool,45,3.0,Sat 3:37 am,False
+Managua,Nicaragua,Passing clouds. Warm,82,9.0,Fri 8:37 pm,False
+Manila,Philippines,Partly sunny. Warm,80,2.0,Sat 10:37 am,False
+Melbourne,Australia,Thundershowers. Broken clouds,68,20.0,Sat 1:37 pm,False
+Mexico City,Mexico,Light rain. Mostly cloudy,46,8.0,Fri 8:37 pm,False
+Miami,USA,Passing clouds. Mild,69,3.0,Fri 9:37 pm,False
+Minneapolis,USA,Overcast. Quite cool,42,11.0,Fri 8:37 pm,False
+Minsk,Belarus,Light snow. Passing clouds,27,8.0,Sat 5:37 am,False
+Montevideo,Uruguay,Clear. Mild,63,0.0,Fri 11:37 pm,False
+Montréal,Canada,Light rain. Fog,36,9.0,Fri 9:37 pm,False
+Moscow,Russia,Overcast. Chilly,29,4.0,Sat 5:37 am,False
+Mumbai,India,Clear. Mild,75,5.0,Sat 8:07 am,False
+Nairobi,Kenya,Passing clouds. Mild,64,8.0,Sat 5:37 am,False
+Nassau,Bahamas,Passing clouds. Mild,75,6.0,Fri 9:37 pm,False
+New Delhi,India,Fog. Cool,53,0.0,Sat 8:07 am,False
+New Orleans,USA,Clear. Cool,52,7.0,Fri 8:37 pm,False
+New York,USA,Overcast. Cool,47,8.0,Fri 9:37 pm,False
+Oslo,Norway,Passing clouds. Cold,25,2.0,Sat 3:37 am,False
+Ottawa,Canada,Light rain. Fog,36,2.0,Fri 9:37 pm,False
+Paris,France,Clear. Chilly,30,7.0,Sat 3:37 am,False
+Perth,Australia,Passing clouds. Mild,73,9.0,Sat 10:37 am,False
+Philadelphia,USA,Passing clouds. Cool,48,16.0,Fri 9:37 pm,False
+Phoenix,USA,Passing clouds. Mild,70,0.0,Fri 7:37 pm,False
+Prague,Czechia,Overcast. Chilly,28,6.0,Sat 3:37 am,False
+Reykjavik,Iceland,Snow flurries. Passing clouds,36,13.0,Sat 2:37 am,False
+Rio de Janeiro,Brazil,Mostly cloudy. Mild,72,8.0,Fri 11:37 pm,False
+Riyadh,Saudi Arabia,Clear. Refreshingly cool,57,2.0,Sat 5:37 am,False
+Rome,Italy,Passing clouds. Cool,50,3.0,Sat 3:37 am,False
+Salt Lake City,USA,Mostly cloudy. Cool,46,3.0,Fri 7:37 pm,False
+San Francisco,USA,Overcast. Cool,61,6.0,Fri 6:37 pm,False
+San Juan,Puerto Rico,Passing clouds. Warm,80,3.0,Fri 10:37 pm,False
+San Salvador,El Salvador,Passing clouds. Warm,77,9.0,Fri 8:37 pm,False
+Santiago,Chile,Clear. Mild,72,7.0,Fri 11:37 pm,False
+Santo Domingo,Dominican Republic,Passing clouds. Warm,84,0.0,Fri 10:37 pm,False
+São Paulo,Brazil,Overcast. Mild,66,5.0,Fri 11:37 pm,False
+Seattle,USA,Light rain. Fog,49,0.0,Fri 6:37 pm,False
+Seoul,South Korea,Sunny. Cool,50,16.0,Sat 11:37 am,False
+Shanghai,China,Passing clouds. Refreshingly cool,59,8.0,Sat 10:37 am,False
+Singapore,Singapore,Broken clouds. Warm,82,2.0,Sat 10:37 am,False
+Sofia,Bulgaria,Fog. Cool,45,2.0,Sat 4:37 am,False
+St. John's,Canada,Light rain. Overcast,37,3.0,Fri 11:07 pm,False
+Stockholm,Sweden,Clear. Cold,18,0.0,Sat 3:37 am,False
+Suva,Fiji,Overcast. Warm,81,25.0,Sat 2:37 pm,False
+Sydney,Australia,Sprinkles. Broken clouds,79,24.0,Sat 1:37 pm,False
+Taipei,Taiwan,Broken clouds. Mild,70,2.0,Sat 10:37 am,False
+Tallinn,Estonia,Overcast. Chilly,30,6.0,Sat 4:37 am,False
+Tashkent,Uzbekistan,Clear. Chilly,39,0.0,Sat 7:37 am,False
+Tegucigalpa,Honduras,Passing clouds. Mild,66,10.0,Fri 8:37 pm,False
+Tokyo,Japan,Sprinkles. Fog,52,5.0,Sat 11:37 am,False
+Toronto,Canada,Passing clouds. Chilly,37,8.0,Fri 9:37 pm,False
+Vancouver,Canada,Mostly cloudy. Cool,48,7.0,Fri 7:37 pm,False
+Vienna,Austria,Overcast. Chilly,30,13.0,Sat 3:37 am,False
+Warsaw,Poland,Passing clouds. Cold,23,9.0,Sat 3:37 am,False
+Washington DC,USA,Overcast. Cool,48,12.0,Fri 9:37 pm,False
+Winnipeg,Canada,Quite cool,44,3.0,Fri 9:37 pm,False
+Yangon,Myanmar,Passing clouds. Mild,75,2.0,Sat 9:07 am,False
+Zagreb,Croatia,Light snow. Overcast,34,9.0,Sat 3:37 am,False
+Zürich,Switzerland,Passing clouds. Chilly,32,6.0,Sat 3:37 am,False
