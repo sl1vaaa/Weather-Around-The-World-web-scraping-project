@@ -61,7 +61,45 @@ The cleaned dataset is saved as:
 
 clean_weather.csv
 
-4. Saving cleaned and transformed data into SQLite database
+4. Data Cleaning Results
+
+The original dataset contained 141 records and 6 columns. During the cleaning process, the following transformations were performed:
+
+Removed leading and trailing whitespace from text fields.
+
+Converted temperature and wind speed values from strings into numeric values.
+
+Identified two unavailable wind speed measurements in Athens, Greece, and Jerusalem, Israel.
+
+Replaced the two unavailable wind speed values with the median wind speed of 7 mph.
+
+Added a Wind_Imputed column to identify which wind values were estimated rather than originally observed.
+
+Checked for duplicate records and duplicate city-country combinations. No duplicates were found.
+
+The cleaned dataset still contains 141 records but now has 7 columns.
+
+Before cleaning:
+
+141 rows and 6 columns.
+
+Temperature and wind speed stored as text.
+
+Two unavailable wind speed values.
+
+After cleaning:
+
+141 rows and 7 columns.
+
+Temperature stored in Temperature_F.
+
+Wind speed stored in Wind_mph.
+
+Wind_Imputed identifies the two estimated wind values.
+
+No missing values or duplicate city-country combinations.
+
+5. Saving cleaned and transformed data into SQLite database
 
 After generating both CSV files, execute:
 
@@ -77,9 +115,31 @@ clean_weather: Stores the cleaned and transformed data from clean_weather.csv.
 
 The database can be queried using SQL to retrieve records, verify data, and perform additional analysis.
 
-5. Expected Output
+6. SQL Queries and Database Analysis
 
-After running both programs, the project directory should contain:
+After importing the CSV files into SQLite, SQL queries were used to verify and analyze the database.
+
+The following operations were performed:
+
+SELECT: Retrieved sample records from the cleaned weather table.
+
+WHERE: Identified records with imputed wind speeds.
+
+AVG() and COUNT(): Calculated average temperatures and counted cities by country.
+
+GROUP BY: Grouped weather records by country.
+
+HAVING: Filtered results to show only countries with multiple cities.
+
+ORDER BY: Sorted countries by average temperature.
+
+Duplicate Check: Used GROUP BY and HAVING to check for repeated city-country combinations.
+
+The database contains two tables with 141 records each. The cleaned dataset represents 93 countries, with 12 countries containing multiple cities.
+
+7. Expected Output
+
+After running all three Python scripts in order, the project directory should contain:
 
 Weather-Around-The-World-web-scraping-project/
 │
@@ -91,5 +151,4 @@ Weather-Around-The-World-web-scraping-project/
 ├── weather.db
 └── README.md
 
-The scraper currently retrieves approximately 141 weather records. The cleaning script preserves the original dataset and generates a separate cleaned CSV for further analysis.
-
+The scraper currently retrieves approximately 141 weather records. The cleaning script preserves the original dataset and generates a separate cleaned CSV for further analysis. The database script imports both datasets into SQLite for querying and analysis.
