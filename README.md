@@ -23,7 +23,7 @@ cd Weather-Around-The-World-web-scraping-project
 
 Install the required Python libraries:
 
-pip install selenium pandas
+pip install -r requirements.txt
 
 2. Run the Web Scraper
 
@@ -115,7 +115,41 @@ clean_weather: Stores the cleaned and transformed data from clean_weather.csv.
 
 The database can be queried using SQL to retrieve records, verify data, and perform additional analysis.
 
-6. SQL Queries and Database Analysis
+6. Interactive Weather Dashboard
+
+![Weather Around The World Dashboard](dashboard1.png)
+![Weather Around The World Dashboard](dashboard2.png)
+![Weather Around The World Dashboard](dashboard3.png)
+
+The project includes an interactive dashboard built using Streamlit and Plotly. The dashboard loads the cleaned weather data from the SQLite database and allows users to explore weather patterns across different cities and countries.
+
+Dashboard Features:
+
+Displays summary metrics, including total cities, average temperature, and average wind speed.
+
+Visualizes average temperature by country using a bar chart.
+
+Compares temperature and wind speed across cities using a scatter plot.
+
+Displays wind speed distribution using a histogram.
+
+Provides interactive filters for selecting countries and temperature ranges.
+
+Allows users to download filtered weather data as a CSV file.
+
+Run the Dashboard:
+
+Make sure Streamlit and Plotly are installed:
+
+pip install streamlit plotly
+
+Run the application:
+
+streamlit run app.py
+
+The dashboard will open in your web browser.
+
+7. SQL Queries and Database Analysis
 
 After importing the CSV files into SQLite, SQL queries were used to verify and analyze the database.
 
@@ -137,7 +171,7 @@ Duplicate Check: Used GROUP BY and HAVING to check for repeated city-country com
 
 The database contains two tables with 141 records each. The cleaned dataset represents 93 countries, with 12 countries containing multiple cities.
 
-7. Expected Output
+8. Expected Output
 
 After running all three Python scripts in order, the project directory should contain:
 
@@ -146,9 +180,14 @@ Weather-Around-The-World-web-scraping-project/
 ├── get_weather.py
 ├── clean_weather.py
 ├── save_to_database.py
+├── app.py
 ├── get_weather.csv
 ├── clean_weather.csv
 ├── weather.db
-└── README.md
+├── README.md
+├── requirements.txt
+├── dashboard1.png
+├── dashboard2.png
+└── dashboard3.png
 
 The scraper currently retrieves approximately 141 weather records. The cleaning script preserves the original dataset and generates a separate cleaned CSV for further analysis. The database script imports both datasets into SQLite for querying and analysis.
