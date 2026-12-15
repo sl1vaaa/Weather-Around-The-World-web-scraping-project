@@ -149,7 +149,11 @@ streamlit run app.py
 
 The dashboard will open in your web browser.
 
-7. SQL Queries and Database Analysis
+7. Deployed my app to Streamlit Community Cloud
+
+service_urls.txt contains the public url to this app
+
+8. SQL Queries and Database Analysis
 
 After importing the CSV files into SQLite, SQL queries were used to verify and analyze the database.
 
@@ -171,7 +175,7 @@ Duplicate Check: Used GROUP BY and HAVING to check for repeated city-country com
 
 The database contains two tables with 141 records each. The cleaned dataset represents 93 countries, with 12 countries containing multiple cities.
 
-8. Expected Output
+9. Expected Output
 
 After running all three Python scripts in order, the project directory should contain:
 
@@ -188,6 +192,7 @@ Weather-Around-The-World-web-scraping-project/
 ├── requirements.txt
 ├── dashboard1.png
 ├── dashboard2.png
-└── dashboard3.png
+├── dashboard3.png
+└── service_urls.txt
 
 The scraper currently retrieves approximately 141 weather records. The cleaning script preserves the original dataset and generates a separate cleaned CSV for further analysis. The database script imports both datasets into SQLite for querying and analysis.
