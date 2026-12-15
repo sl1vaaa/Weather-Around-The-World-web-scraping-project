@@ -117,6 +117,10 @@ The database can be queried using SQL to retrieve records, verify data, and perf
 
 6. Interactive Weather Dashboard
 
+![Weather Around The World Dashboard](dashboard1.png)
+![Weather Around The World Dashboard](dashboard2.png)
+![Weather Around The World Dashboard](dashboard3.png)
+
 The project includes an interactive dashboard built using Streamlit and Plotly. The dashboard loads the cleaned weather data from the SQLite database and allows users to explore weather patterns across different cities and countries.
 
 Dashboard Features:
@@ -181,6 +185,9 @@ Weather-Around-The-World-web-scraping-project/
 ├── clean_weather.csv
 ├── weather.db
 ├── README.md
-└── requirements.txt
+├── requirements.txt
+├── dashboard1.png
+├── dashboard2.png
+└── dashboard3.png
 
 The scraper currently retrieves approximately 141 weather records. The cleaning script preserves the original dataset and generates a separate cleaned CSV for further analysis. The database script imports both datasets into SQLite for querying and analysis.

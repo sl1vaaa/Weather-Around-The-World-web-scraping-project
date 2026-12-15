@@ -69,10 +69,6 @@ print(clean_df.dtypes)
 print("\nMissing values after cleaning:")
 print(clean_df.isnull().sum())
 
-
-clean_df.to_csv("clean_weather.csv", index=False)
-
-
 problem_indices = clean_df[clean_df["Wind_mph"].isna()].index
 
 print("\nRecords with problematic wind values:")

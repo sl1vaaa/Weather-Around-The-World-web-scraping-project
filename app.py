@@ -112,10 +112,11 @@ fig3 = px.histogram(
     nbins=10,
     title="Distribution of Wind Speeds Across Cities",
     labels={
-        "Wind_mph": "Wind Speed (mph)",
-        "count": "Number of Cities"
+        "Wind_mph": "Wind Speed (mph)"
     }
 )
+
+fig3.update_yaxes(title_text="Number of Cities")
 
 st.plotly_chart(fig3, use_container_width=True)
 
